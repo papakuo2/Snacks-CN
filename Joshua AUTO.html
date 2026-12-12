@@ -27,7 +27,11 @@ const titles = [
   "The East of the Jordan Inheritance Audio",
   "The West of the Jordan Inheritance Audio",
   "The Allotment for Judah Audio",
-  "The Allotment for Ephraim and Manasseh Audio"
+  "The Allotment for Ephraim and Manasseh Audio",
+  "The Allotment for Benjamin Audio",
+  "The Allotments for Simeon and Zebulun Audio",
+  "The Allotments for Issachar and Asher Audio",
+  "The Allotments for Naphtali and Dan Audio"
 ];
 
 const playlist = [];
@@ -52,7 +56,7 @@ function goToTrack() {
     player.src = playlist[currentTrackIndex];
     player.play();
   } else {
-    alert("小品前言／內容編號超出範圍。請輸入一個不大於 34 的數字");
+    alert("小品前言／內容編號超出範圍。請輸入一個不大於 42 的數字");
   }
 }
 
